@@ -55,7 +55,7 @@
             // 
             // btnSalir
             // 
-            btnSalir.Location = new Point(696, 382);
+            btnSalir.Location = new Point(45, 206);
             btnSalir.Name = "btnSalir";
             btnSalir.Size = new Size(75, 45);
             btnSalir.TabIndex = 1;
@@ -67,7 +67,8 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            BackColor = SystemColors.ActiveCaption;
+            ClientSize = new Size(488, 332);
             Controls.Add(btnSalir);
             Controls.Add(btnProductos);
             Controls.Add(btnMarcas);

@@ -36,7 +36,7 @@
             colPrecioCompra = new DataGridViewTextBoxColumn();
             colPrecioVenta = new DataGridViewTextBoxColumn();
             label1 = new Label();
-            txtCantidad = new TextBox();
+            txtCantidadTotal = new TextBox();
             toolStrip1 = new ToolStrip();
             tsbEditar = new ToolStripButton();
             tsbActualizar = new ToolStripButton();
@@ -63,9 +63,10 @@
             // 
             // splitContainer1.Panel2
             // 
+            splitContainer1.Panel2.BackColor = Color.Gray;
             splitContainer1.Panel2.Controls.Add(label1);
-            splitContainer1.Panel2.Controls.Add(txtCantidad);
-            splitContainer1.Size = new Size(1015, 388);
+            splitContainer1.Panel2.Controls.Add(txtCantidadTotal);
+            splitContainer1.Size = new Size(889, 388);
             splitContainer1.SplitterDistance = 308;
             splitContainer1.TabIndex = 3;
             // 
@@ -81,7 +82,7 @@
             dgvDatos.Name = "dgvDatos";
             dgvDatos.ReadOnly = true;
             dgvDatos.RowHeadersVisible = false;
-            dgvDatos.Size = new Size(1015, 308);
+            dgvDatos.Size = new Size(889, 308);
             dgvDatos.TabIndex = 0;
             // 
             // colMarcaId
@@ -126,24 +127,25 @@
             label1.AutoSize = true;
             label1.Location = new Point(31, 27);
             label1.Name = "label1";
-            label1.Size = new Size(58, 15);
+            label1.Size = new Size(86, 15);
             label1.TabIndex = 1;
-            label1.Text = "Cantidad:";
+            label1.Text = "Cantidad Total:";
             // 
-            // txtCantidad
+            // txtCantidadTotal
             // 
-            txtCantidad.Location = new Point(95, 24);
-            txtCantidad.Name = "txtCantidad";
-            txtCantidad.ReadOnly = true;
-            txtCantidad.Size = new Size(100, 23);
-            txtCantidad.TabIndex = 0;
+            txtCantidadTotal.Location = new Point(123, 19);
+            txtCantidadTotal.Name = "txtCantidadTotal";
+            txtCantidadTotal.ReadOnly = true;
+            txtCantidadTotal.Size = new Size(100, 23);
+            txtCantidadTotal.TabIndex = 0;
             // 
             // toolStrip1
             // 
+            toolStrip1.BackColor = SystemColors.ActiveBorder;
             toolStrip1.Items.AddRange(new ToolStripItem[] { tsbEditar, tsbActualizar, toolStripSeparator1, tsbCerrar });
             toolStrip1.Location = new Point(0, 0);
             toolStrip1.Name = "toolStrip1";
-            toolStrip1.Size = new Size(1015, 62);
+            toolStrip1.Size = new Size(889, 62);
             toolStrip1.TabIndex = 2;
             toolStrip1.Text = "toolStrip1";
             // 
@@ -189,9 +191,11 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1015, 450);
+            BackColor = SystemColors.ActiveCaptionText;
+            ClientSize = new Size(889, 450);
             Controls.Add(splitContainer1);
             Controls.Add(toolStrip1);
+            ForeColor = Color.Blue;
             Name = "FrmProductos";
             Text = "FrmProductos";
             Load += FrmProductos_Load;
@@ -212,7 +216,7 @@
         private SplitContainer splitContainer1;
         private DataGridView dgvDatos;
         private Label label1;
-        private TextBox txtCantidad;
+        private TextBox txtCantidadTotal;
         private ToolStrip toolStrip1;
         private ToolStripButton tsbEditar;
         private ToolStripSeparator toolStripSeparator1;

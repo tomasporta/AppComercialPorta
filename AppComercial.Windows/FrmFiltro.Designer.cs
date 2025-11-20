@@ -70,7 +70,7 @@
             button1.Name = "button1";
             button1.Size = new Size(75, 52);
             button1.TabIndex = 4;
-            button1.Text = "OK";
+            button1.Text = "Aceptar";
             button1.UseVisualStyleBackColor = true;
             button1.Click += button1_Click;
             // 
@@ -82,6 +82,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackColor = SystemColors.AppWorkspace;
             ClientSize = new Size(530, 219);
             Controls.Add(txtMarca);
             Controls.Add(label1);

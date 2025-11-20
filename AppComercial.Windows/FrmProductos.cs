@@ -35,7 +35,7 @@ namespace AppComercial.Windows
         {
             productosListDto = _servicioProductos.GetLista();
             GridHelper.MostrarDatosEnGrilla(productosListDto, dgvDatos);
-            txtCantidad.Text = productosListDto.Count.ToString();
+            txtCantidadTotal.Text = productosListDto.Count.ToString();
         }
 
         private void tsbEditar_Click(object sender, EventArgs e)
@@ -45,14 +45,14 @@ namespace AppComercial.Windows
             var textoFiltro = frm.GetTextoFiltro();
             var productosFiltro = _servicioProductos.GetLista(textoFiltro);
             GridHelper.MostrarDatosEnGrilla(productosFiltro, dgvDatos);
-            txtCantidad.Text = productosFiltro.Count.ToString();
+            txtCantidadTotal.Text = productosFiltro.Count.ToString();
         }
 
         private void tsbActualizar_Click(object sender, EventArgs e)
         {
             productosListDto= _servicioProductos.GetLista();
             GridHelper.MostrarDatosEnGrilla(productosListDto, dgvDatos);
-            txtCantidad.Text = productosListDto.Count.ToString();
+            txtCantidadTotal.Text = productosListDto.Count.ToString();
         }
     }
 }
